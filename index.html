@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>THERMAL PROTECTION | ASTRONAUTICS</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <style>
+        :root {
+            --space-black: #05070a;
+            --accent-blue: #00d4ff;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--space-black);
+            color: #e0e0e0;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, .navbar-brand {
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* --- STICKY GLOW NAVBAR --- */
+        .navbar {
+            background: rgba(5, 7, 10, 0.8) !important;
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--glass-border);
+            padding: 1rem 0;
+            transition: 0.4s;
+        }
+
+        .nav-link {
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: var(--accent-blue) !important;
+            text-shadow: 0 0 10px var(--accent-blue);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(5,7,10,1)), 
+                        url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            border-left: 4px solid var(--accent-blue);
+            padding-left: 30px;
+        }
+
+        /* --- GLASS CARDS & SECTIONS --- */
+        .section {
+            padding: 100px 0;
+        }
+
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 35px;
+            height: 100%;
+            transition: all 0.4s ease;
+        }
+
+        .glass-card:hover {
+            border-color: var(--accent-blue);
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 212, 255, 0.1);
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 50px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--accent-blue);
+        }
+
+        /* --- ANIMATION CLASS --- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- TABLES --- */
+        .custom-table {
+            background: var(--glass-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+        }
+
+        .table thead {
+            background: var(--accent-blue);
+            color: #000;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            border-top: 1px solid var(--glass-border);
+            padding: 50px 0;
+            background: #020305;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <span style="color: var(--accent-blue);">✦</span> THERMAL SYS
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#abstract">Abstract</a></li>
+                <li class="nav-item"><a class="nav-link" href="#ch1">Ch 1</a></li>
+                <li class="nav-item"><a class="nav-link" href="#ch2">Ch 2</a></li>
+                <li class="nav-item"><a class="nav-link" href="#ch3">Ch 3</a></li>
+                <li class="nav-item"><a class="nav-link" href="#ch4">Analysis</a></li>
+                <li class="nav-item"><a class="nav-link" href="#ch6">Summary</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content animate__animated animate__fadeInLeft">
+            <h1 class="display-2 fw-bold">THERMAL PROTECTION<br><span style="color: var(--accent-blue);">STRATEGIES</span></h1>
+            <p class="lead mb-4">Engineering survival in the harshest vacuum of the cosmos.</p>
+            <a href="#abstract" class="btn btn-outline-info btn-lg px-5">Explore Mission</a>
+        </div>
+    </div>
+</section>
+
+<section id="abstract" class="section">
+    <div class="container">
+        <div class="row reveal">
+            <div class="col-lg-8">
+                <h2 class="section-title">Project Abstract</h2>
+                <div class="glass-card">
+                    <p class="fs-5">Investigating advanced thermal protection systems for modern spacecraft, this project explores the mitigation of extreme temperature fluctuations—from solar radiation to Earth’s infrared emissions. By balancing mass constraints with orbital mission requirements, we define the next generation of space endurance.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="ch1" class="section">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6 reveal">
+                <h2 class="section-title">Chapter 1: Basics</h2>
+                <div class="glass-card">
+                    <h4>Spacecraft Typology</h4>
+                    <p>Understanding the distinction between crewed life-support vehicles and autonomous scientific probes is vital for thermal load calculation.</p>
+                    <ul class="mt-3 text-info">
+                        <li>Radiation Shielding</li>
+                        <li>Mechanical Integrity</li>
+                        <li>Launch Vibration Resilience</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="ch2" class="col-md-6 reveal">
+                <h2 class="section-title">Chapter 2: Risks</h2>
+                <div class="glass-card">
+                    <h4>Thermal Hazards</h4>
+                    <p>Spacecraft face a binary environment: extreme heat when facing the sun and cryogenic cold in the shadows.</p>
+                    <div class="mt-3 p-3 bg-dark rounded border border-secondary">
+                        <small class="text-info d-block mb-1">Critical Failure Point:</small>
+                        Electronic component degradation due to rapid thermal cycling.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="ch3" class="section">
+    <div class="container">
+        <h2 class="section-title">Chapter 3: Control Systems</h2>
+        <div class="row g-4 reveal">
+            <div class="col-md-4">
+                <div class="glass-card text-center">
+                    <div class="display-6 mb-3">❄️</div>
+                    <h5>Passive (MLI)</h5>
+                    <p>Highly reflective gold or aluminum layers that stop radiative heat transfer.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="glass-card text-center">
+                    <div class="display-6 mb-3">🔥</div>
+                    <h5>Active Control</h5>
+                    <p>Fluid loops, heaters, and pumped radiators for dynamic heat rejection.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="glass-card text-center">
+                    <div class="display-6 mb-3">⚡</div>
+                    <h5>Thermoelectric</h5>
+                    <p>Advanced systems converting waste heat directly into usable electricity.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="ch4" class="section">
+    <div class="container">
+        <h2 class="section-title text-center d-block">System Comparison</h2>
+        <div class="reveal">
+            <div class="table-responsive custom-table">
+                <table class="table table-dark table-hover m-0">
+                    <thead>
+                        <tr>
+                            <th>Strategy</th>
+                            <th>Efficiency</th>
+                            <th>Mass Cost</th>
+                            <th>Reliability</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Multi-Layer Insulation</td><td>High</td><td>Minimal</td><td>Very High</td></tr>
+                        <tr><td>Liquid Cooling Loops</td><td>Extreme</td><td>Heavy</td><td>Moderate</td></tr>
+                        <tr><td>Ablative Shields</td><td>Maximum</td><td>Moderate</td><td>Single Use</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="ch5" class="section">
+    <div class="container">
+        <h2 class="section-title">Visual Systems</h2>
+        <section id="ch5" class="section">
+    <div class="container">
+        <h2 class="section-title">Visual Systems & Engineering</h2>
+        <div class="row g-4 reveal">
+            <div class="col-md-4">
+                <div class="glass-card p-2 text-center">
+                    <div class="img-container mb-3" style="overflow:hidden; border-radius:12px;">
+                        <img src="https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?auto=format&fit=crop&q=80&w=600" 
+                             class="img-fluid hover-zoom" 
+                             alt="Multi-Layer Insulation">
+                    </div>
+                    <h5 class="text-info">MLI Gold Foil</h5>
+                    <p class="small text-secondary">A multi-layer radiation shield used to prevent heat loss in the vacuum of space.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="glass-card p-2 text-center">
+                    <div class="img-container mb-3" style="overflow:hidden; border-radius:12px;">
+                        <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&q=80&w=600" 
+                             class="img-fluid hover-zoom" 
+                             alt="ISS Radiators">
+                    </div>
+                    <h5 class="text-info">ISS Radiator Panels</h5>
+                    <p class="small text-secondary">Active ammonia-filled loops that reject internal heat into the cold of deep space.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="glass-card p-2 text-center">
+                    <div class="img-container mb-3" style="overflow:hidden; border-radius:12px;">
+                        <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&q=80&w=600" 
+                             class="img-fluid hover-zoom" 
+                             alt="Heat Shield">
+                    </div>
+                    <h5 class="text-info">Ablative Shielding</h5>
+                    <p class="small text-secondary">Materials that burn away during re-entry to carry heat away from the capsule.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .hover-zoom {
+        transition: transform 0.5s ease;
+        object-fit: cover;
+        height: 250px;
+        width: 100%;
+    }
+    .glass-card:hover .hover-zoom {
+        transform: scale(1.1);
+    }
+</style>
+</section>
+
+<footer id="ch6">
+    <div class="container text-center">
+        <h2 class="mb-4">Final Verdict</h2>
+        <p class="col-md-8 mx-auto text-secondary mb-5">
+            The future of space exploration depends on the harmony between passive insulation and active intelligence. As we push toward Mars, thermal efficiency remains our greatest shield against the void.
+        </p>
+        <p class="small text-uppercase tracking-widest" style="color: var(--accent-blue);">© 2026 Aerospace Thermal Research Project</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // Intersection Observer for Scroll Reveals
+    const observerOptions = {
+        threshold: 0.15
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', function() {
+        const nav = document.querySelector('.navbar');
+        if (window.scrollY > 50) {
+            nav.style.padding = '0.5rem 0';
+            nav.style.background = 'rgba(5, 7, 10, 0.95) !important';
+        } else {
+            nav.style.padding = '1rem 0';
+        }
+    });
+</script>
+
+</body>
+</html>
